@@ -127,11 +127,9 @@ body {
 /* ---------- Apps ---------- */
 .apps {
   display: grid;
-  grid-template-columns: repeat(auto-fill, 150px);
-  gap: 1.5rem 1rem;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 3rem 2rem;
+  grid-template-columns: repeat(auto-fill, 190px);
+  gap: 2rem 1.25rem;
+  padding: 2.5rem 2rem;
 }
 
 .app {
@@ -145,16 +143,16 @@ body {
 }
 
 .app-icon {
-  width: 150px;
-  height: 150px;
-  border-radius: 32px;
+  width: 190px;
+  height: 190px;
+  border-radius: 40px;
   transition: transform 0.2s;
 }
 
 /* For icons whose artwork fills the whole image (no built-in margin),
    so they line up in size with the others */
 .app-icon.full-bleed {
-  padding: 8px;
+  padding: 10px;
 }
 
 .app:hover .app-icon {
@@ -163,7 +161,7 @@ body {
 
 .app-name {
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 1.15rem;
 }
 
 /* ---------- Page header (inner pages) ---------- */
