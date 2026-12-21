@@ -142,10 +142,6 @@ body {
   text-decoration: none;
 }
 
-.app[hidden] {
-  display: none;
-}
-
 .app-icon {
   width: 190px;
   height: 190px;
